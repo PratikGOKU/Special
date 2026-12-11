@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday, Sayali 🎂 | A Surprise Made With Love</title>
+  <meta name="description" content="A little birthday surprise made with love for the most special person — 12 December 💗 Roses, memories, games and a secret love letter, just for you.">
+  <meta name="keywords" content="happy birthday, birthday surprise, love letter, 12 December, romantic surprise">
+  <meta name="author" content="Made with love">
+  <!-- Privacy: keeps your personal photos out of Google search results.
+       Delete the next line only if you WANT this page to appear in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FF69A6">
+  <meta name="color-scheme" content="light">
+
+  <!-- Link preview (WhatsApp / Instagram / iMessage).
+       Tip: after deploying, replace "assets/og-cover.jpg" with the full URL,
+       e.g. https://YOUR-USERNAME.github.io/YOUR-REPO/assets/og-cover.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hey Sayali! 💗 Ek surprise tujhi vaat baghtay...">
+  <meta property="og:description" content="Open kar ani bagh — fakt tujhyasathi banavla ahe. 🎂💌">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hey Sayali! 💗 Ek surprise tujhi vaat baghtay...">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-locked">
+  <canvas id="ambient" class="ambient" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===================== 1. OPENING ===================== -->
+  <section id="intro" class="intro" aria-label="Opening surprise">
+    <div class="intro__flowers" aria-hidden="true">
+      <span class="blossom blossom--tl"></span>
+      <span class="blossom blossom--tr"></span>
+      <span class="blossom blossom--bl"></span>
+      <span class="blossom blossom--br"></span>
+      <span class="blossom blossom--sm blossom--ml"></span>
+      <span class="blossom blossom--sm blossom--mr"></span>
+    </div>
+
+    <div class="intro__content">
+      <span class="chip intro__chip" data-cfg="intro.chip">💌 A little something, only for you</span>
+      <h1 class="intro__title"><span class="shimmer-text" data-cfg="intro.title">Hey Beautiful! 💗</span></h1>
+      <p class="intro__line" data-cfg="intro.line1">Mala tula ek surprise dyaycha ahe...</p>
+      <p class="intro__line intro__line--soft" data-cfg="intro.line2">Pan tyasathi tula ek choti goshta karavi lagel!</p>
+
+      <div class="intro__task">
+        <button class="heart-charger" id="heartCharger" type="button" aria-label="Tap the heart three times">
+          <svg class="heart-charger__svg" viewBox="0 0 100 92" aria-hidden="true">
+            <defs>
+              <clipPath id="heartClip">
+                <path d="M50 88C20 66 2 48 2 28 2 12 14 2 28 2c10 0 18 6 22 14C54 8 62 2 72 2c14 0 26 10 26 26 0 20-18 38-48 60z"/>
+              </clipPath>
+              <linearGradient id="heartFillGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FF9CC8"/>
+                <stop offset="1" stop-color="#E64C8A"/>
+              </linearGradient>
+            </defs>
+            <path class="heart-charger__bg" d="M50 88C20 66 2 48 2 28 2 12 14 2 28 2c10 0 18 6 22 14C54 8 62 2 72 2c14 0 26 10 26 26 0 20-18 38-48 60z"/>
+            <g clip-path="url(#heartClip)">
+              <rect class="heart-charger__level" id="heartLevel" x="-10" y="0" width="120" height="92" fill="url(#heartFillGrad)"/>
+            </g>
+            <path class="heart-charger__outline" d="M50 88C20 66 2 48 2 28 2 12 14 2 28 2c10 0 18 6 22 14C54 8 62 2 72 2c14 0 26 10 26 26 0 20-18 38-48 60z"/>
+          </svg>
+          <span class="heart-charger__count" id="heartCount">0/3</span>
+        </button>
+        <p class="intro__task-text" id="taskText" data-cfg="intro.task" aria-live="polite">Ya heart la 3 vela tap kar 👇</p>
+      </div>
+
+      <div class="intro__cta">
+        <button class="btn btn--primary btn--xl intro__open" id="openSurprise" type="button" disabled>
+          <span data-cfg="intro.button">Open Your Surprise ❤️</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="heart-wipe" id="heartWipe" aria-hidden="true">
+    <svg viewBox="0 0 100 92">
+      <defs>
+        <linearGradient id="wipeGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FFD1E3"/>
+          <stop offset=".5" stop-color="#FF8FBF"/>
+          <stop offset="1" stop-color="#FF69A6"/>
+        </linearGradient>
+      </defs>
+      <path d="M50 88C20 66 2 48 2 28 2 12 14 2 28 2c10 0 18 6 22 14C54 8 62 2 72 2c14 0 26 10 26 26 0 20-18 38-48 60z" fill="url(#wipeGrad)"/>
+    </svg>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="nav" aria-label="Main navigation">
+    <a class="nav__brand" href="#home"><span class="nav__heart">💗</span> <span data-cfg="herName">Sayali</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home" data-nav="home"><span aria-hidden="true">🎂</span> Home</a>
+      <a href="#rose" data-nav="rose"><span aria-hidden="true">🌹</span> Rose</a>
+      <a href="#memories" data-nav="memories"><span aria-hidden="true">📸</span> Memories</a>
+      <a href="#moment" data-nav="moment"><span aria-hidden="true">💑</span> Us</a>
+      <a href="#games" data-nav="games"><span aria-hidden="true">🎮</span> Games</a>
+      <a href="#letter" data-nav="letter"><span aria-hidden="true">💌</span> Letter</a>
+      <a href="#gift" data-nav="gift"><span aria-hidden="true">🎁</span> Gift</a>
+      <a href="#finale" data-nav="finale"><span aria-hidden="true">🎆</span> Finale</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main" class="main" aria-hidden="true">
+
+    <!-- ===================== 2. HERO ===================== -->
+    <section id="home" class="hero" aria-label="Happy Birthday">
+      <div class="hero__balloons" id="balloons" aria-hidden="true"></div>
+
+      <figure class="polaroid polaroid--hero polaroid--left">
+        <img id="heroPhotoL" alt="Us together" width="720" height="1280" decoding="async">
+        <figcaption>💗</figcaption>
+      </figure>
+      <figure class="polaroid polaroid--hero polaroid--right">
+        <img id="heroPhotoR" alt="Us together" width="720" height="1280" decoding="async">
+        <figcaption>✨</figcaption>
+      </figure>
+
+      <div class="hero__content">
+        <span class="chip chip--glow" id="countdownChip">🎉 12 December</span>
+        <h1 class="hero__title">
+          <span class="hero__script" data-cfg="hero.script">Happy Birthday,</span>
+          <span class="hero__name" data-cfg="hero.title">My Princess! 🎂</span>
+        </h1>
+        <p class="hero__subtitle" data-cfg="hero.subtitle">12 December – A Day Made Special Because You Were Born.</p>
+
+        <div class="cake-wrap">
+          <button class="cake" id="cake" type="button" aria-label="Make a wish and blow the candles">
+            <span class="cake__glow"></span>
+            <span class="cake__plate"></span>
+            <span class="cake__tier cake__tier--bottom">
+              <span class="cake__cream"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="cake__label">Happy Birthday</span>
+            </span>
+            <span class="cake__tier cake__tier--top">
+              <span class="cake__cream"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="cake__heart">❤</span>
+            </span>
+            <span class="cake__candles">
+              <span class="candle"><span class="flame"></span><span class="smoke"></span></span>
+              <span class="candle"><span class="flame"></span><span class="smoke"></span></span>
+              <span class="candle"><span class="flame"></span><span class="smoke"></span></span>
+            </span>
+          </button>
+          <p class="cake-hint" id="cakeHint" aria-live="polite" data-cfg="hero.cakeHint">Cake var tap kar, wish maag ani candles fuk! 🕯️</p>
+          <button class="btn btn--ghost btn--sm" id="relightBtn" type="button" hidden><span data-cfg="hero.relight">Punha light kar 🕯️</span></button>
+        </div>
+
+        <a href="#rose" class="btn btn--primary btn--lg hero__cta"><span data-cfg="hero.cta">Let's Begin Our Journey 💗</span></a>
+      </div>
+
+      <a href="#rose" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ===================== 3. ROSE ===================== -->
+    <section id="rose" class="section rose-section" aria-labelledby="roseTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow" data-cfg="rose.eyebrow">For You 🌹</span>
+          <h2 class="section-title" id="roseTitle" data-cfg="rose.title">Ek rose tuzyasathi... 🌹</h2>
+          <p class="section-sub" data-cfg="rose.subtitle">Karanki tujhya smile peksha beautiful kahi nahi.</p>
+        </header>
+
+        <div class="rose-stage" id="roseStage" data-reveal>
+          <svg class="rose-svg" id="roseSvg" viewBox="0 0 400 480" role="img" aria-label="A rose for you"></svg>
+          <div class="rose-hearts" id="roseHearts" aria-hidden="true"></div>
+        </div>
+
+        <p class="rose-message" id="roseMessage" aria-live="polite" hidden></p>
+
+        <div class="btn-row" data-reveal>
+          <button class="btn btn--primary btn--lg" id="acceptRose" type="button"><span data-cfg="rose.acceptButton">Accept My Rose ❤️</span></button>
+          <button class="btn btn--ghost btn--lg" id="kissBtn" type="button"><span data-cfg="rose.kissButton">Give Me One Kiss 😘</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. GALLERY ===================== -->
+    <section id="memories" class="section gallery-section" aria-labelledby="galleryTitle">
+      <div class="deco-hearts" aria-hidden="true"><i>💗</i><i>💕</i><i>💖</i><i>🤍</i><i>💗</i><i>💞</i></div>
+      <div class="container container--wide">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow" data-cfg="gallery.eyebrow">Memories 📸</span>
+          <h2 class="section-title" id="galleryTitle" data-cfg="gallery.title">Our Little World ❤️</h2>
+          <p class="section-sub" data-cfg="gallery.subtitle">Pratyek photo madhye ek vegli story ahe...</p>
+        </header>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. LITTLE MOMENT (stickman animation) ===================== -->
+    <section id="moment" class="section scene-section" aria-labelledby="sceneTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow" data-cfg="scene.eyebrow">A Little Moment 🎬</span>
+          <h2 class="section-title" id="sceneTitle" data-cfg="scene.title">Ek Chhoti Si Goshta... 🎬</h2>
+          <p class="section-sub" data-cfg="scene.subtitle"></p>
+        </header>
+        <div class="scene glass" data-reveal>
+          <div class="scene__stage" id="sceneStage">
+            <svg class="scene__svg" id="sceneSvg" viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Animation: I walk up to you, give you a rose and kiss your forehead"></svg>
+            <span class="scene__label" id="labelBoy" data-cfg="scene.boyLabel" aria-hidden="true">Me 😎</span>
+            <span class="scene__label scene__label--her" id="labelGirl" data-cfg="scene.girlLabel" aria-hidden="true">Sayali 👑</span>
+            <span class="scene__bubble" id="bubbleBoy" aria-hidden="true"></span>
+            <span class="scene__bubble scene__bubble--her" id="bubbleGirl" data-cfg="scene.girlSays" aria-hidden="true">Awww 🥹💗</span>
+          </div>
+          <p class="scene__caption" id="sceneCaption" aria-live="polite"></p>
+          <div class="btn-row">
+            <button class="btn btn--ghost btn--sm" id="sceneReplay" type="button" hidden><span data-cfg="scene.replay">Punha bagh 🔁</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. GAMES ===================== -->
+    <section id="games" class="section games-section" aria-labelledby="gamesTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow" data-cfg="games.eyebrow">Game Time 🎮</span>
+          <h2 class="section-title" id="gamesTitle" data-cfg="games.title">Chal, thoda khelu ya! 🎮</h2>
+          <p class="section-sub" data-cfg="games.subtitle"></p>
+        </header>
+
+        <div class="game-tabs" role="tablist" aria-label="Games" data-reveal>
+          <button class="game-tab is-active" role="tab" id="tab-quiz" aria-controls="game-quiz" aria-selected="true" data-game="quiz" type="button"><span data-cfg="games.quiz.tab">💭 Quiz</span></button>
+          <button class="game-tab" role="tab" id="tab-memory" aria-controls="game-memory" aria-selected="false" data-game="memory" type="button" tabindex="-1"><span data-cfg="games.memory.tab">🧠 Memory Match</span></button>
+          <button class="game-tab" role="tab" id="tab-catch" aria-controls="game-catch" aria-selected="false" data-game="catch" type="button" tabindex="-1"><span data-cfg="games.catchHearts.tab">💗 Catch Hearts</span></button>
+          <button class="game-tab" role="tab" id="tab-words" aria-controls="game-words" aria-selected="false" data-game="words" type="button" tabindex="-1"><span data-cfg="games.words.tab">🔤 Word Jumble</span></button>
+          <button class="game-tab" role="tab" id="tab-tot" aria-controls="game-tot" aria-selected="false" data-game="tot" type="button" tabindex="-1"><span data-cfg="games.thisOrThat.tab">⚖️ This or That</span></button>
+          <button class="game-tab" role="tab" id="tab-unlock" aria-controls="game-unlock" aria-selected="false" data-game="unlock" type="button" tabindex="-1"><span data-cfg="games.unlock.tab">💌 Love Lock</span></button>
+        </div>
+
+        <div class="game-shell glass" data-reveal>
+          <div class="game-panel is-active" id="game-quiz" role="tabpanel" aria-labelledby="tab-quiz"></div>
+          <div class="game-panel" id="game-memory" role="tabpanel" aria-labelledby="tab-memory" hidden></div>
+          <div class="game-panel" id="game-catch" role="tabpanel" aria-labelledby="tab-catch" hidden></div>
+          <div class="game-panel" id="game-words" role="tabpanel" aria-labelledby="tab-words" hidden></div>
+          <div class="game-panel" id="game-tot" role="tabpanel" aria-labelledby="tab-tot" hidden></div>
+          <div class="game-panel" id="game-unlock" role="tabpanel" aria-labelledby="tab-unlock" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. LOVE LETTER ===================== -->
+    <section id="letter" class="section letter-section" aria-labelledby="letterTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow" data-cfg="letter.eyebrow">Just For You 💌</span>
+          <h2 class="section-title" id="letterTitle" data-cfg="letter.title">Ek Secret Goshta Sangaychi Ahe...</h2>
+          <p class="section-sub" data-cfg="letter.subtitle"></p>
+        </header>
+
+        <div class="letter-stage" id="letterStage" data-reveal>
+          <div class="envelope" id="envelope">
+            <div class="envelope__back"></div>
+            <div class="envelope__paper" aria-hidden="true">
+              <span class="envelope__paper-title">For You 💗</span>
+              <span class="envelope__paper-lines"></span>
+            </div>
+            <div class="envelope__front"></div>
+            <div class="envelope__flap"></div>
+            <button class="envelope__seal" id="envelopeSeal" type="button" aria-label="Open the letter">💗</button>
+          </div>
+          <button class="btn btn--primary btn--lg" id="openLetter" type="button"><span data-cfg="letter.button">Open My Heart ❤️</span></button>
+
+          <article class="letter-paper" id="letterPaper" hidden>
+            <span class="letter-paper__stamp" aria-hidden="true">💌</span>
+            <div class="letter-paper__body" id="letterBody"></div>
+            <p class="letter-paper__sign" id="letterSign">
+              <span data-cfg="letter.signature">Forever tujha</span>
+              <span class="letter-paper__name" data-cfg="fromName">Tujha Pagal 💗</span>
+            </p>
+            <div class="letter-paper__actions">
+              <button class="btn btn--ghost btn--sm" id="skipLetter" type="button">Skip ⏩</button>
+              <button class="btn btn--ghost btn--sm" id="replayLetter" type="button" hidden>Punha vach 🔁</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. GIFT ===================== -->
+    <section id="gift" class="section gift-section" aria-labelledby="giftTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow" data-cfg="gift.eyebrow">One More Thing 🎁</span>
+          <h2 class="section-title" id="giftTitle" data-cfg="gift.title">Ajun ek gift baki ahe...</h2>
+          <p class="section-sub" data-cfg="gift.subtitle"></p>
+        </header>
+
+        <div class="gift-stage" id="giftStage" data-reveal>
+          <div class="gift-rays" aria-hidden="true"></div>
+          <button class="gift" id="giftBox" type="button" aria-label="Unwrap your gift">
+            <span class="gift__shadow"></span>
+            <span class="gift__box"><span class="gift__ribbon-v"></span><span class="gift__ribbon-h"></span></span>
+            <span class="gift__lid">
+              <span class="gift__ribbon-v"></span>
+              <span class="gift__bow">
+                <i class="gift__loop gift__loop--l"></i>
+                <i class="gift__loop gift__loop--r"></i>
+                <i class="gift__tail gift__tail--l"></i>
+                <i class="gift__tail gift__tail--r"></i>
+                <i class="gift__knot"></i>
+              </span>
+            </span>
+          </button>
+          <div class="gift-message glass" id="giftMessage" hidden></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn--primary btn--lg" id="unwrapBtn" type="button"><span data-cfg="gift.button">Unwrap Your Gift 🎁</span></button>
+        </div>
+
+        <div class="coupons" id="coupons" hidden>
+          <h3 class="coupons__title" data-cfg="gift.couponsTitle">Tujhe Love Coupons 🎟️</h3>
+          <p class="coupons__hint" data-cfg="gift.couponsHint"></p>
+          <div class="coupons__grid" id="couponGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. FINALE ===================== -->
+    <section id="finale" class="finale" aria-labelledby="finaleTitle">
+      <div class="finale__float" id="finaleFloat" aria-hidden="true"></div>
+      <div class="finale__glow" aria-hidden="true"></div>
+      <div class="finale__content">
+        <div class="mini-cake" aria-hidden="true">
+          <span class="mini-cake__candle"><span class="flame"></span></span>
+          <span class="mini-cake__top"></span>
+          <span class="mini-cake__bottom"></span>
+          <span class="mini-cake__plate"></span>
+        </div>
+        <h2 class="finale__title" id="finaleTitle" data-cfg="finale.title">Happy Birthday, My Forever Favourite Person! ❤️</h2>
+        <p class="finale__line" data-cfg="finale.line1">Tu hasat raha, khush raha... karan tuzha smile majhya sathi saglyat precious ahe.</p>
+        <p class="finale__love" data-cfg="finale.line2">I LOVE YOU IN EVERY UNIVERSE! 💗</p>
+        <button class="btn btn--primary btn--xl" id="lastSurpriseBtn" type="button"><span data-cfg="finale.button">One Last Surprise? 🥹</span></button>
+      </div>
+    </section>
+
+    <footer class="footer"><p data-cfg="footer">Made with 💗 only for you · 12.12</p></footer>
+  </main>
+
+  <!-- ===================== POPUPS ===================== -->
+  <div class="modal" id="kissModal" role="dialog" aria-modal="true" aria-labelledby="kissTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card">
+      <button class="modal__x" type="button" data-close aria-label="Close">×</button>
+      <div class="kiss-lips" id="kissLips" aria-hidden="true">💋</div>
+      <h3 class="modal__title" id="kissTitle">Mwahhh! 😘</h3>
+      <p class="modal__text" id="kissText"></p>
+      <p class="kiss-count">Kisses: <b id="kissCount">1</b> 😘</p>
+      <div class="btn-row">
+        <button class="btn btn--primary" id="kissMore" type="button">Ajun ek! 🙈</button>
+        <button class="btn btn--ghost" id="kissClose" type="button" data-close>Thik ahe, bas 💗</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="giftModalText" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card modal__card--gift">
+      <button class="modal__x" type="button" data-close aria-label="Close">×</button>
+      <div class="modal__emoji" aria-hidden="true">🥹💗</div>
+      <p class="modal__big" id="giftModalText"></p>
+      <div class="btn-row"><button class="btn btn--primary" type="button" data-close>Aww ❤️</button></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__btn lightbox__close" id="lbClose" type="button" aria-label="Close">×</button>
+    <button class="lightbox__btn lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lightbox__figure" id="lbFigure">
+      <img id="lbImg" alt="">
+      <figcaption class="lightbox__caption">
+        <span id="lbCaption"></span>
+        <span class="lightbox__count" id="lbCount"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Next photo">›</button>
+    <button class="lightbox__btn lightbox__love" id="lbLove" type="button" aria-label="Love this photo">💗</button>
+  </div>
+
+  <div class="final-overlay" id="finalOverlay" role="dialog" aria-modal="true" aria-label="One last surprise" hidden>
+    <div class="final-overlay__inner">
+      <figure class="polaroid polaroid--final">
+        <img id="finalPhoto" alt="Us, forever" decoding="async">
+        <figcaption id="finalCaption"></figcaption>
+      </figure>
+      <div class="final-overlay__text" id="finalText" aria-live="polite"></div>
+      <div class="btn-row final-overlay__actions" id="finalActions">
+        <button class="btn btn--ghost" id="replayAll" type="button">Punha suruvatipasun 🔁</button>
+        <button class="btn btn--primary" id="closeFinal" type="button">Close 💗</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas id="fx" class="fx" aria-hidden="true"></canvas>
+
+  <script src="js/config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
